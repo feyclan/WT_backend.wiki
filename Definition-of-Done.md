@@ -23,9 +23,10 @@
 2. The documentation is read and understood by atleast 1 person who was not contributing to the issue 
 3. The code is available in github, and contains explanation to the function of (parts of) the code
 
-# security 
+# Security 
 
 1. attention is given to the Authorization of the product. i.e. who has access and who doesn't?
+2. (data) in which tables is data stored and who has access to these tables.
 
 # Branch Naming
 When naming branch names, we adopt the format `category-ticketnumber` to ensure clarity and traceability. Here are the guidelines for each category:
