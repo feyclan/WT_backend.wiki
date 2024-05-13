@@ -1,6 +1,6 @@
 # General
 
-1. **Issue Done:** The created item/answer solves the problem of the issue. 
+1. **Issue Done:** The created item/answer solves the problem of the issue, and the acceptance criteria of the stakeholder are met. 
 2. **Reviewed:** The created item/answer has undergone at least one peer-review, and any identified issues or feedback have been addressed.
 3. **No conflicts:** The created item/answer does not conflict with previous items. When conflict arises edit/change one or both items to resolve the conflict. 
 
@@ -16,6 +16,16 @@
 2. Documented with comments
 3. Reviewed by a peer
 4. Intrigated with Back-End
+
+# Documentation 
+
+1. the issue has a clear description of all the choices made and the steps taken.
+2. The documentation is read and understood by atleast 1 person who was not contributing to the issue 
+3. The code is available in github, and contains explanation to the function of (parts of) the code
+
+# security 
+
+1. attention is given to the Authorization of the product. i.e. who has access and who doesn't?
 
 # Branch Naming
 When naming branch names, we adopt the format `category-ticketnumber` to ensure clarity and traceability. Here are the guidelines for each category:
