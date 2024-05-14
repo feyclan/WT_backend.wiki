@@ -26,5 +26,5 @@
 # Security 
 
 1. attention is given to the Authorization of the product. i.e. who has access and who doesn't?
-2. (data) in which tables is data stored and who has access to these tables.
+2. in which tables is data stored ? and who has access to these tables? (data)
 
