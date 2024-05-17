@@ -67,11 +67,28 @@ Calling this endpoint creates a book copy in the database with the information s
 It expects an object with the following properties:
 * state
 
-There is a return response stating that the copy was added.
+There is a return response stating that the copy was added. The creation of a book copy can only be done by a Trainer
 
 ### bookcopy/update
 
 This endpoint updates an existing book copy. 
+
+It expects an object with the following properties:
+* state
+
+If the update of the book is successful it will send a return response stating that the copy is successfully updated.
+
+### bookcopy/delete/{bookCopyId}
+
+This endpoint deletes a copy by its book copy ID.
+
+It expects an object with the following properties:
+* bookCopyId
+
+
+If the deletion of the copy is successful there is a response object stating that the book copy is deleted with book copy details.
+
+
 ## Category
 
 ## dto
