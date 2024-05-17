@@ -14,6 +14,14 @@ For each endpoint the form in which the data is send on a successful request is 
 
 ## Book
 
+### book/all
+This endpoint expects a Post-request.
+Calling this endpoint returns a list of all books in the database including their data.
+
+It expects an input with the following property
+* pageNr: Integer
+
+
 ### book/create
 This endpoint expects a Post-request.
 Calling this endpoint creates a book in the database with the information send along with the request.
