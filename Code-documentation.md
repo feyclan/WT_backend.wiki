@@ -25,11 +25,25 @@ It expects an object with the following properties:
 * imageLink: String
 * isbn: String
 * authors: List<String>
+* categories: List<String>
 
 No data is send back to the front-end only whether the request was successful or not.
 
 
 ## BookCopy
+
+## Category
+
+## dto
+
+## Filter
+
+## Loan
+
+## Reservation
+
+## Review
+- none existent
 
 ## User
 
