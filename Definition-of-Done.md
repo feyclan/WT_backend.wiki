@@ -10,13 +10,6 @@
 2. **Documentation:** Relevant documentation has been written according to the agreed documentation standards.
 3. **Tested:** Code has been manually tested and should work according to the intended purpose. 
 
-# Datawarehouse
-
-1. Bug-free
-2. Documented with comments
-3. Reviewed by a peer
-4. Intrigated with Back-End
-
 # Documentation 
 
 1. the issue has a clear description of all the choices made and the steps taken.
