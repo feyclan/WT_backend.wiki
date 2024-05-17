@@ -40,6 +40,38 @@ No data is send back to the front-end only whether the request was successful or
 
 ## BookCopy
 
+### bookcopy/all
+
+This endpoint expects a post request.
+Calling this endpoint returns a list of all book copies.
+
+It expects an input with the following property:
+* The HttpServletRequest object that contains the request the client made of the servlet.
+
+The response is an object containing a list of book copies and additional information.
+
+### bookcopy/all/{bookId}
+This endpoint expects a post request.
+Calling this endpoint returns a list of all book copies for a specific book.
+
+It expects an input with the following property:
+* The HttpServletRequest object that contains the request the client made of the servlet.
+
+The response is an object containing a list of book copies for the requested book and additional information.
+
+
+### bookcopy/create
+This endpoint expects a Post-request.
+Calling this endpoint creates a book copy in the database with the information send along with the request.
+
+It expects an object with the following properties:
+* state
+
+There is a return response stating that the copy was added.
+
+### bookcopy/update
+
+This endpoint updates an existing book copy. 
 ## Category
 
 ## dto
