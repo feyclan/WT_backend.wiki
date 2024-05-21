@@ -37,6 +37,32 @@ It expects an object with the following properties:
 
 No data is send back to the front-end only whether the request was successful or not.
 
+### book/update
+
+This endpoint updates an existing book. 
+
+It expects an object with the following properties:
+
+* title: String
+* description: String
+* imageLink: String
+* publishingDate: LocalDate
+* isbn: String
+* authors: List<String>
+* categories: List<String>
+
+If the update was successful there will be a message stating 'Book updated with id '
+
+
+### books/delete/{id}
+
+This endpoint deleted a book by its ID. 
+
+It expects an object with the following properties:
+* bookId
+
+If the update was successful there will be a message stating 'Book with id deleted'
+
 
 ## BookCopy
 
