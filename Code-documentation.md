@@ -147,7 +147,12 @@ The response is an object containing a list of all the loans of the user.
 
 ### loan/user/{id}
 
-????
+This endpoint expects a post request containing all the loans for a specific user by user ID.
+
+It expects an object with the following property:
+* userId
+
+The response is an object containing the loan for the requested user and additional information 
 
 ### loan/search
 
