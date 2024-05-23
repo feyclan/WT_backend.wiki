@@ -108,7 +108,7 @@ If the update of the book is successful it will send a return response stating t
 
 This endpoint deletes a copy by its book copy ID.
 
-It expects an object with the following properties:
+It expects an object with the following property:
 * bookCopyId
 
 
@@ -122,6 +122,35 @@ If the deletion of the copy is successful there is a response object stating tha
 ## Filter
 
 ## Loan
+
+### loan/all
+
+This endpoint expects a post request containing a list of all the loans.
+
+### loan/{id}
+
+This endpoint expects a post request containing a specific loan by an ID.
+
+It expects an object with the following property:
+* id
+
+The response is an object containing the loan including additional information.
+
+### loan/user/all
+
+This endpoint expects a post request containing all the loans of a specific user.
+
+It expects an object with the following property:
+* user
+
+The response is an object containing a list of all the loans of the user.
+
+### loan/user/{id}
+
+????
+
+### loan/search
+
 
 ## Reservation
 
