@@ -123,9 +123,10 @@ If the deletion of the copy is successful there is a response object stating tha
 
 This method is used to add a new category to the database. It checks if the category already exists, and if it doesn't it adds it sets the name and saves it to the database.
 
-## Dto
-
 ## Filter
+The filter method is a used to Filter every HTTP request that is given and perform a token validation. It fetches the 'Authorization' header from the request, which should contain the token. 
+If the token is present, it will fetch the corresponding user from the database, and proceed with the next filter in the chain.
+If it doesn't, it will send an error and stops any further processing.
 
 ## Loan
 
