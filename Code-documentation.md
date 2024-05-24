@@ -184,7 +184,7 @@ If the update is successful, there will be a response stating 'Loan updated succ
 ### loan/delete/{id}
 This endpoint deletes a loan by its ID.
 
-It expects an object with the following property:
+It expects an input with the following property:
 * loanId
 
 If the deletion is successful, there will be a response stating 'Loan deleted successfully'.
@@ -192,21 +192,72 @@ If the deletion is successful, there will be a response stating 'Loan deleted su
 ## Reservation
 
 ### reservation/all
+This endpoint expects a Get request. Calling this endpoint returns all the existing reservations in the database.
 
+### reservation/{id}
+This endpoint expects a Get request. Calling this endpoint returns all the reservations with a given ID. 
 
-## Review
-- none existent
+It expects an input with the following property:
+* reservationId
+
+### reservation/user/all
+This endpoint expects a Get request.
+Calling this endpoint returns all the reservations for the user that is currently logged in.
+
+### reservation/user/{id}
+This endpoint expects a Get request. Calling this endpoint returns all the reservations of a specific user by user ID.
+
+It expects an input with the following property:
+* id
+
+### reservation/search
+This endpoint expects a Post-request.
+Calling this endpoint returns a list of reservations based on a certain criteria.
+
+### reservation/create
+This endpoint expects a Post-request.
+Calling this endpoint creates a new reservation.
+
+It expects an input with the following properties:
+* requestDate
+* reservationStatus
+
+If the request is successful, there will be a response stating 'Reservation created successfully'.
+
+### reservation/update
+This endpoint updates an existing reservation. 
+
+It expects an input with the following properties:
+* reservationRequest
+* date
+* user
+
+If the request is successful, there will be a response stating 'Reservation updated successfully'.
+
+### reservation/delete/{id}
+This endpoint deletes a reservation by its given ID.
+
+It expects an input with the following property:
+* reservationId
+
+If the request is successful, there will be a message stating 'Reservation deleted successfully'.
+
 
 ## User
 
-### User/{id}
+### user/all
+This endpoint expects a Post request.
+Calling this endpoint returns a list containing all the users in the database.
+
+### user/{id}
 This endpoint expects a Get request.
 Calling this endpoint returns a user with the given id.
 
-The input it expects is a number denoting the id of a user.
+It expects an input with the following property: 
+* id
 
 The data send back to the front-end is an object containing the following properties:
-* Id: Long.
+* id: Long.
 * firstName String.
 * lastName String.
 * email String.
@@ -214,5 +265,60 @@ The data send back to the front-end is an object containing the following proper
 * reviews List<Long>. The ids of all reviews connected to this user.
 * reservations List<Long>. The ids of all reservations connected to this user.
 * loans List<Long>. The ids of all loans connected to this user.
+
+### user/search
+This endpoint expects a Post request.
+Calling this endpoint creates a search for users based on certain criteria.
+
+### user/create
+This endpoint expects a Post request.
+Calling this endpoint creates a new user.
+
+It expects an object with the following properties:
+* firstName
+* lastName
+* email
+* hashedPassword
+* role
+
+### user/update
+This endpoint updates an existing user.
+
+It expects an object with the following properties:
+* firstName
+* lastName
+* email
+* hashedPassword
+* role
+
+If the update is successful, there will be a response stating 'User updated successfully'.
+
+### user/delete/{id}
+This endpoint deletes an existing user given the ID.
+
+It expects an object with the following property
+* id
+
+If the deletion is successful, there will be response stating 'User deleted successfully'.
+
+### user/login
+This endpoint expects a Post request.
+Calling this end point logs in a user.
+
+It expects an object with the following properties:
+* email
+* password
+
+It will send a response to the back-end containing:
+* firstName
+* userToken
+* role
+
+### user/logout
+This endpoint expects a Post request.
+Calling this endpoint logs out a user.
+
+If the log out is successful, there will be a response stating 'User is logged out'.
+
 
 
