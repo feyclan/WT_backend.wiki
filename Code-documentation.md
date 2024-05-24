@@ -119,8 +119,11 @@ If the deletion of the copy is successful there is a response object stating tha
 
 
 ## Category
+### CategoryService
 
-## dto
+This method is used to add a new category to the database. It checks if the category already exists, and if it doesn't it adds it sets the name and saves it to the database.
+
+## Dto
 
 ## Filter
 
